@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+
+   <html>
+
+      <head>
+   
+         <title>مكتبة مايند </title>
+
+         <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@700;800&display=swap" rel="stylesheet">
+
+         <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+    
+      </head>
+
+      <body>
+
+         <div class="header-section">   <!-- قسم الرأس يحتوي على النصوص التي فوق خانة البحث -->
+           
+            <h1 class="main-title">مكتبة مايند</h1>   <!-- العنوان في الهيد -->
+
+            <p class="sub-title">أفضل الملازم التعليمية لعام 2026 </p>   <!-- النص اسفل العنوان -->
+
+            <div class="search-container">   <!-- حاوية تضم مربع ادخال البحث و يحتوي على زر ابحث -->
+
+                <img class="mind-logo-anim" src="images/Mind_Transparent_2-removebg-preview.png">
+
+               <input 
+               type="text" 
+               id="userInput" 
+               class="search-input" 
+               placeholder="اكتب اسم الأستاذ">   <!-- حقل البحث -->
+
+               <button 
+               class="btn-search" 
+               onclick="executeSearch()"> ابحث </button>   <!-- زر ابحث في حقل البحث -->
+
+            </div>   <!-- نهاية الدف الخاص بحقل البحث -->
+
+         </div>   <!-- نهاية قسم الرأس -->
+
+         <div id="results-container">   <!-- هذا هو المعرض الأساسي للأساتذة و الملازم و يكون مخفيا مجرد وعاء -->
+        
+            <div id="haider-walid" class="teacher-group">   <!-- قسم ملازم الاستاذ حيدر وليد -->
+
+               <div class="book-card">   <!-- يمثل الحاوية الكاملة للبطاقة الخاصة للملزمة الواحدة -->
+
+                  <div class="image-wrapper">   <!-- دف يحتوي على صورة -->
+
+                     <img class="mlz" src="images/حيدر وليد جزء اول.jpg" alt="ملزمة">   <!-- صورة الملزمة -->
+
+                  </div>   <!-- نهاية الدف الذي يحتوي على صولاة الملزمة -->
+
+                  <div class="card-details">   <!-- دف يحتوي على معلومات الملزمة -->
+
+                    <span class="badge">السادس العلمي</span>   <!-- الصف -->
+
+                    <h3 class="book-name"> ملزمة الرياضيات - الجزء الأول </h3>   <!-- نوع الملزمة -->
+
+<!-- يحتوي على معلومات الملزمة مع شكل الايقونة -->      <p class="mlz-info"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7eb67d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                                    </svg> الأصدار 2026</p>
+
+<!-- يحتوي على معلومات الملزمة مع شكل الايقونة -->      <p class="mlz-info"> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7eb67d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                                    <polyline points="2 17 12 22 22 17"></polyline>
+                                                    <polyline points="2 12 12 17 22 12"></polyline>
+                                                    </svg> الفصل 1 - 2 - 6 </p>
+
+
+<!-- يحتوي على معلومات الملزمة مع شكل الايقونة -->     <p class="mlz-info"> <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7eb67d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                                   <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                                   <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                                   </svg> 221 صفحة </p>  
+ 
+
+                    <div class="footer-card">   <!-- دف يحتوي على السعر و على زر اضافة للسلة -->
+
+                       <span class="price-text">13,000 <small>د.ع</small> </span>   <!-- السعر و العملة -->
+
+                       <svg  class="icon-in-btn-add" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white"
+                       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-left: -246px; margin-top : 0.3px ; z-index : 2 ; ">
+                       <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                       <line x1="3" y1="6" x2="21" y2="6"></line>
+                       <path d="M16 10a4 4 0 0 1-8 0"></path>
+                       </svg>   <!-- الايقونة --> 
+
+                       <button class="btn-order" style=" margin-bottom : 20px" onclick="addToCart('رياضيات حيدر وليد ج1', 13000)">اضف للسلة </button>   <!-- زر اضافة للسلة -->
+
+                    </div>   <!-- نهاية الدف الذي يحتوي على السعلا و زر اضافة للسلة -->
+
+                  </div>   <!-- نهاية الدف الذي يحتوي على معلومات الملزمة -->
+
+               </div>   <!-- نهاية الحاوية الكاملة للبطاقة الواحدة ( نهاية الكارد ) -->
+
+            </div>   <!-- نهاية قسم ملازم حيدر وليد -->
+
+         </div>   <!-- نهاية دف الاساتذة -->       
+
+         <div class="modern-cart" onclick="openModal()">   <!-- السلة --> 
+
+            <div class="cart-info">   <!-- معلومات السلة --> 
+
+               <span id="cart-count">0</span>   <!-- عدد الملازم في السلة --> 
+
+               <small>ملزمة في السلة</small>   <!-- نص ( ملزمة في السلة على السلة ) --> 
+
+            </div>   <!-- نهاية دف معلومات شكل السلة --> 
+
+            <div class="cart-icon-circle">   <!-- دف يحتوي على ايقونة السلة --> 
+
+               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="9" cy="21" r="1"></circle>
+  <circle cx="20" cy="21" r="1"></circle>
+  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+</svg>
+
+            </div>   <!-- نهاية دف صورة ايقونة السلة --> 
+
+         </div>   <!-- نهاية دف السلة --> 
+
+         <div id="orderModal" class="modal-overlay">   <!-- النافذة الخاصة بملئ المعلومات هذه هي الطبقة الخفية التي تحمل كل شيء --> 
+
+            <div class="modal-box">   <!-- هي النافذة التي تحتوي على الاستمارة التي يملأها الزبون --> 
+
+               <div class="text" style="margin: 0 0 20px 0;">
+                
+                  <h2> تأكيد الطلب 📦 </h2> 
+
+                   <button class="btn-close-x" onclick="closeModal()">✖</button>   <!-- زر اغلاق النافذة -->
+                
+              </div>   <!--النص الذي اعلى النافذة --> 
+
+               <div class="input-group-mlz">   <!-- تحتوي على خانة الملازم التي اشتراها الزبون --> 
+
+                  <label class="design"> الملازم المختارة</label>   <!-- النص الذي فوق خانة مشتريات الزبون --> 
+
+                  <div id="cartItemsList"></div>   <!-- المنطقة الفعلية لظهور الملازم التي اشتراها ازبون  --> 
+
+               </div>   <!-- نهاية دف الخانة الاولى ( مشتريات الزبون )--> 
+
+               <div class="input-group">   <!-- تحتوي على خانة رقم الهاتف ( الأساسي ) -->   
+                
+                  <label class="design"> رقم الهاتف الأساسي</label>   <!-- النص الذي فوق خانة الرقم الأساسي --> 
+                
+                  <input type="tel" id="userPhone" placeholder="07XXXXXXXX" required>   <!-- خانة كتابة الرقم --> 
+                 
+               </div>   <!-- نهاية دف الخانة الثانية ( رقم الهاتف الاساسي ) --> 
+
+               <div class="input-group">   <!-- تحتوي على خانة رقم الهاتف الاختياري --> 
+
+                  <label class="design"> رقم هاتف ثانٍ ( اختياري )</label>   <!-- النص الذي فوق خانة الرقم الاضافي --> 
+
+                  <input type="tel" id="userPhone2" placeholder="07XXXXXXXXX" maxlength="11" oninput="this.value = this.value.replace(/[^0-9]/g, '')">   <!-- خانة اضافة الرقم -->
+
+              </div>   <!-- نهاية دف الخانة الثالثة ( رقم الهاتف الاضافي ) -->
+
+              <div class="address-row">   <!-- هو الدف الاب المنظم الذي يجعل حقل المحافظة و القضاء يظهران في سطر واحد -->
+
+                 <div class="input-group">   <!-- تحتوي على خانة المحافظة -->
+
+                    <label class="design">المحافظة</label>   <!-- النص الذي فوق حقل المحافظة -->
+
+                    <select id="userCity" onchange="calculateTotal()" required 
+                    style="width : 100% 
+                    ;background-color : #f0f3f5cf
+; border : 1px solid #d5d5d5
+; margin-top : 50px    
+; padding : 7.5px
+; border-radius : 10px
+; outline : none">
+
+                       <option value="" disabled selected>اختر المحافظة</option>
+
+                       <option value="بغداد">بغداد</option>
+
+                       <option value="أربيل">أربيل</option>
+
+                       <option value="الأنبار">الأنبار</option>
+
+                       <option value="بابل">بابل</option>
+
+                       <option value="البصرة">البصرة</option>
+
+                       <option value="دهوك">دهوك</option>
+
+                       <option value="القادسية">القادسية</option>
+
+                       <option value="ديالى">ديالى</option>
+
+                       <option value="ذي قار">ذي قار</option>
+
+                       <option value="السليمانية">السليمانية</option>
+
+                       <option value="صلاح الدين">صلاح الدين</option>
+
+                       <option value="كربلاء">كربلاء</option>
+
+                       <option value="كركوك">كركوك</option>
+
+                       <option value="المثنى">المثنى</option>
+
+                       <option value="ميسان">ميسان</option>
+
+                       <option value="النجف">النجف</option>
+
+                       <option value="نينوى">نينوى</option>
+
+                       <option value="واسط">واسط</option>
+
+                   </select>   <!-- خانة اضافة المحافظة -->
+
+                 </div>   <!-- نهاية دف خانة المحافظة -->
+
+                 <div class="input-group">   <!-- تحتوي على خانة القضاء -->
+
+                    <label class="design"> القضاء</label>   <!-- النص الذي فوق خانة القضاء -->
+
+                    <input class="city" type="text" id="userDist" placeholder="المنطقة" required>   <!-- خانة اضافة القضاء -->
+
+                 </div>   <!-- ننهاية خانة القضاء -->
+
+              </div>   <!-- نهاية العنوان بالأكمل المحافظة و القضاء -->
+
+              <div class="total-box">   <!-- خانة حساب السعر النهائية -->
+
+                 <div class="total-line">   <!-- الدف الذي يحتوي على سعر الملازم -->
+                  
+                   <span class="black">سعر الملازم:</span>   <!-- خانة حساب سعر الملازم --> 
+                   
+                   <span class="black" id="subTotal">0 د.ع</span>   <!-- السعر ال1ي يظهر امام سعر الملازم -->
+                       
+                 </div>   <!-- نهاية الدف الذي يحتوي على سعر الملازم -->
+
+                 <div class="total-line">   <!-- الدف الذي يحتوي على سعر التوصيل -->
+                
+                    <span class="black">سعر التوصيل:</span>   <!-- خانة حساب سعر التوصيل --> 
+
+                    <span class="black" id="deliveryPrice">0 د.ع</span>   <!-- السعر الذي يظهر امام خانة سعر التصيل -->
+                
+                 </div>   <!-- نهاية الدف الذي يحتوي على سعر التوصيل -->
+
+                 <div class="total-line final-total">   <!-- الدف الذي يحتوي على المجموع الكلي -->
+                    
+                    <span class="green">المجموع الكلي:</span>   <!-- خانة حساب المجموع الكلي -->
+                    
+                    <span class="green" id="totalPrice">0 د.ع</span>   <!-- السعر الذي يظهر امام خانة المجموع الكلي -->
+                
+                 </div>   <!-- نهاية الدف الخاص بالمجموع الكلي -->
+
+              </div>   <!-- نهاية خانة الاسعار -->
+
+              <div class="modal-actions">   <!-- دف يحتوي ازرار الاتصال ( تيليغرام و واتساب و انستغرام ) -->
+
+                <button class="action-btn btn-wa" onclick="sendOrder('whatsapp')">واتساب</button>   <!-- زر واتساب -->
+
+                <button class="action-btn btn-tg" onclick="sendOrder('telegram')">تليغرام</button>   <!-- زر تيليغرام -->
+
+                <button class="action-btn btn-ig" onclick="openInstagram()">انستغرام</button>   <!-- زر انستغرام -->
+
+              </div>   <!-- نهاية دف ازرار التطبيقات الثلاث -->
+
+              <div class="secondary-actions">   <!-- يحتوي على ازرار اغلاق النافذة و مسح السلة -->
+
+                 <button class="btn-clear" onclick="clearCart()"> مسح السلة </button>   <!-- زر مسح السلة -->
+
+                
+
+              </div>   <!-- ننهاية الدف الذي يحتوي على ازرار الاغلاق و المسح -->
+
+        </div>   <!-- ننهاية النافذة الحقيقية التي تحتوي على محتويات النافذة ( model box ) -->
+
+    </div>   <!-- ننهاية نهاية الطبقة الخفية التي تحتوي على الاستمارة ( model overlay ) -->
+
+</body>
+
+</html>
+
+
+
+<script>
+    // --- 1. المتغيرات الأساسية (مخازن البيانات) ---
+    let cart = []; // مصفوفة فارغة لتخزين الملازم التي يضيفها المستخدم (تتكون من اسم وسعر)
+    let deliveryCost = 0; // متغير لتخزين قيمة التوصيل التي تتغير حسب المحافظة
+
+    // --- 2. دالة التحقق من البيانات (الحارس) ---
+    function isDataValid() {
+        // جلب القيم من حقول الإدخال باستخدام ID كل حقل
+        // .value تجلب النص المكتوب | .trim() تمسح الفراغات الزائدة من البداية والنهاية
+        let phone = document.getElementById('userPhone').value.trim();
+        let phone2 = document.getElementById('userPhone2').value.trim();
+        let city = document.getElementById('userCity').value; // المحافظة من القائمة (لا تحتاج تنظيف)
+        let dist = document.getElementById('userDist').value.trim();
+
+        // فحص الحقول الإجبارية: إذا كانت المحافظة غير مختارة أو الهاتف أو المنطقة فارغين
+        if (city === "" || !phone || !dist) {
+            alert("يرجى ملئ جميع الحقول (اختيار المحافظة، كتابة المنطقة، ورقم الهاتف)");
+            return false; // إرجاع "خطأ" لإيقاف عملية الإرسال
+        }
+
+        // التأكد أن رقم الهاتف الأساسي يتكون من 11 رقم بالضبط
+        if (phone.length !== 11) {
+            alert("خطأ: رقم الهاتف الأساسي يجب أن يتكون من 11 رقم");
+            return false;
+        }
+
+        // فحص رقم الهاتف الثاني: إذا كتب فيه المستخدم شيئاً، يجب أن يكون 11 رقم
+        if (phone2 !== "" && phone2.length !== 11) {
+            alert("خطأ: رقم الهاتف الإضافي يجب أن يكون 11 رقم أو اتركه فارغاً");
+            return false;
+        }
+
+        return true; // إذا نجحت كل الفحوصات، يتم إرجاع "صح" للسماح بالإرسال
+    }
+
+    // --- 3. نظام البحث عن الأساتذة ---
+    function executeSearch() {
+        // جلب النص المكتوب في خانة البحث
+        let input = document.getElementById('userInput').value.trim();
+        let resultsContainer = document.getElementById('results-container');
+        
+        // إخفاء جميع أقسام الأساتذة أولاً لتنظيف الشاشة قبل عرض النتيجة الجديدة
+        document.querySelectorAll('.teacher-group').forEach(group => {
+            group.style.display = 'none'; // تغيير حالة العرض إلى "مخفي"
+        });
+
+        // التحقق مما إذا كان النص المدخل يحتوي على اسم الأستاذ المطلوب
+        if(input.includes("حيدر وليد")) {
+            resultsContainer.style.display = 'grid'; // إظهار الحاوية الكبيرة بنظام الشبكة
+            document.getElementById('haider-walid').style.display = 'contents'; // إظهار ملازم حيدر
+            // تحريك المتصفح تلقائياً إلى مكان الملازم بحركة انسيابية هادئة
+            document.getElementById('haider-walid').scrollIntoView({ behavior: 'smooth' });
+        } 
+        else if(input.includes("احمد النعيمي")) { // مثال لإضافة أستاذ ثانٍ
+            resultsContainer.style.display = 'grid';
+            document.getElementById('ahmed-nuaimi').style.display = 'contents';
+        }
+        else {
+            alert("يرجى كتابة اسم الأستاذ بشكل صحيح"); // تنبيه في حال عدم مطابقة البحث
+        }
+    }
+
+    // --- 4. وظائف سلة المشتريات ---
+    function addToCart(name, price) {
+        // إضافة كائن جديد يحتوي على (الاسم والسعر) إلى نهاية المصفوفة cart
+        cart.push({name, price}); 
+        updateCartUI(); // استدعاء دالة تحديث الرقم الظاهر على السلة
+        
+        // تأثير بصري (تكبير الأيقونة ثم إرجاعها لحجمها الطبيعي عند الإضافة)
+        const cartBtn = document.querySelector('.modern-cart');
+        cartBtn.style.transform = 'scale(1.2)';
+        setTimeout(() => cartBtn.style.transform = 'scale(1)', 200);
+    }
+
+    function updateCartUI() {
+        // وضع عدد العناصر الموجودة في المصفوفة cart داخل عنصر العداد في السلة
+        document.getElementById('cart-count').innerText = cart.length;
+    }
+
+    // --- 5. حساب الأسعار النهائية ---
+    function calculateTotal() {
+        // جمع أسعار الملازم باستخدام reduce (تجمع السعر الحالي مع المجموع التراكمي)
+        let subTotal = cart.reduce((sum, item) => sum + item.price, 0);
+        let city = document.getElementById('userCity').value; // جلب المحافظة المختارة
+
+        // تحديد سعر التوصيل بناءً على المحافظة المختارة من القائمة
+        if (city === "") {
+            deliveryCost = 0; // إذا لم يختار شيئاً، التوصيل صفر
+        } else if (city === "بغداد") {
+            deliveryCost = 4000; // سعر بغداد ثابت
+        } else {
+            deliveryCost = 5000; // سعر بقية المحافظات ثابت
+        }
+
+        // عرض النتائج في واجهة نافذة الطلب مع إضافة تنسيق الفواصل (10,000)
+        document.getElementById('subTotal').innerText = subTotal.toLocaleString() + " د.ع";
+        document.getElementById('deliveryPrice').innerText = deliveryCost.toLocaleString() + " د.ع";
+        document.getElementById('totalPrice').innerText = (subTotal + deliveryCost).toLocaleString() + " د.ع";
+    }
+
+    // --- 6. التحكم بالنافذة المنبثقة (Modal) ---
+    function openModal() {
+        if(cart.length === 0) return alert("السلة فارغة!"); // لا تفتح النافذة إذا لم يشترِ شيئاً
+        document.getElementById('orderModal').style.display = 'flex'; // إظهار النافذة في وسط الشاشة
+        // تحويل أسماء الملازم من المصفوفة إلى نص واحد طويل مفصول بـ (+)
+        renderCartChips();
+        calculateTotal(); // تشغيل دالة الحساب للتأكد من المجموع قبل الإرسال
+    }
+
+    function closeModal() { 
+        document.getElementById('orderModal').style.display = 'none'; // إخفاء النافذة تماماً
+    }
+
+function clearCart() { 
+    if(confirm("هل أنت متأكد من مسح السلة ؟")) { 
+        // 1. تفريغ مصفوفة الملازم وتحديث الواجهة
+        cart = []; 
+        updateCartUI(); 
+        renderCartChips(); 
+        
+        // 2. مسح حقول النصوص (الهواتف والمنطقة)
+        document.getElementById('userPhone').value = '';
+        document.getElementById('userPhone2').value = '';
+        document.getElementById('userDist').value = '';
+        
+        // 3. إعادة قائمة المحافظات للخيار الأول (اختر المحافظة)
+        document.getElementById('userCity').selectedIndex = 0;
+        
+        // 4. إعادة حساب السعر (سيصبح التوصيل والمجموع 0)
+        calculateTotal();
+
+        // 5. إغلاق النافذة (اختياري، يمكنك إزالتها إذا أردت بقاء النافذة مفتوحة وهي فارغة)
+        closeModal();
+        
+        alert("تم مسح السلة وجميع البيانات بنجاح ✅");
+    } 
+}
+    // --- 7. إرسال الطلب (واتساب وتليغرام) ---
+    function sendOrder(method) {
+        if (!isDataValid()) return; // إذا كانت البيانات خاطئة، لا تكمل العملية
+
+        // جلب البيانات النهائية لتضمينها في الرسالة
+        let phone = document.getElementById('userPhone').value;
+        let phone2 = document.getElementById('userPhone2').value || "لا يوجد";
+        let city = document.getElementById('userCity').value;
+        let dist = document.getElementById('userDist').value;
+        let itemsNames = cart.map(i => i.name).join(" + ");
+        // تجهيز نص الرسالة المرتب الذي سيصل لصاحب المكتبة
+        let message = `طلب جديد:\n📚 الملازم: ${cart.map(i => i.name).join(" + ")}\n💵 السعر: ${document.getElementById('subTotal').innerText}\n🚚 التوصيل: ${document.getElementById('deliveryPrice').innerText}\n💰 المجموع: ${document.getElementById('totalPrice').innerText}\n📞 هاتف 1: ${phone}\n📞 هاتف 2: ${phone2}\n📍 العنوان: ${city} - ${dist}`;
+        
+        // تشفير الرسالة (تحويلها لصيغة روابط) وفتح تطبيق المراسلة المختار
+        let url = method === 'whatsapp' ? 
+            `https://wa.me/9647763272728?text=${encodeURIComponent(message)}` : 
+            `https://t.me/+9647763272728?text=${encodeURIComponent(message)}`;
+        
+        window.open(url, '_blank'); // فتح المحادثة في نافذة جديدة
+    }
+
+    // --- 8. ميزة الإنستغرام (نسخ النص) ---
+    function openInstagram() {
+        if (!isDataValid()) return; // التحقق من البيانات أولاً
+
+        let items = cart.map(i => i.name).join(" + ");
+        let total = document.getElementById('totalPrice').innerText;
+        let phone = document.getElementById('userPhone').value;
+        let city = document.getElementById('userCity').value;
+        let dist = document.getElementById('userDist').value;
+
+        // صياغة الرسالة لغرض النسخ
+        let message = `طلب جديد من مكتبة مايند:\n📚 الملازم: ${items}\n💰 المجموع الكلي: ${total}\n📞 الهاتف: ${phone}\n📍 العنوان: ${city} - ${dist}`;
+
+        // استخدام تقنية Clipboard لنسخ النص تلقائياً لجهاز المستخدم
+        navigator.clipboard.writeText(message).then(() => {
+            alert("تم نسخ تفاصيل طلبك تلقائياً! ✅\nسيتم تحويلك الآن للصق الرسالة في الخاص.");
+            window.open('https://www.instagram.com/mind.lll7', '_blank'); // فتح صفحة الإنستغرام
+        });
+    }
+
+function renderCartChips() {
+    const container = document.getElementById('cartItemsList');
+    container.innerHTML = ''; 
+
+    cart.forEach((item, index) => {
+        const chip = document.createElement('div');
+        chip.className = 'item-chip';
+        
+        chip.innerHTML = `
+            <span class="item-name-text">${item.name}</span>
+            <span class="item-price-tag">${item.price.toLocaleString()} د.ع</span>
+            <button class="btn-remove-chip" onclick="removeSpecificItem(${index})">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="3 6 5 6 21 6"></polyline>
+                    <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                    <line x1="10" y1="11" x2="10" y2="17"></line>
+                    <line x1="14" y1="11" x2="14" y2="17"></line>
+                </svg>
+            </button>
+        `;
+        container.appendChild(chip);
+    });
+}
+
+function removeSpecificItem(index) {
+    cart.splice(index, 1); // حذف العنصر
+    updateCartUI(); // تحديث أيقونة السلة الخارجية
+    
+    if (cart.length === 0) {
+        closeModal(); // إغلاق النافذة إذا السلة فرغت
+    } else {
+        renderCartChips(); // تحديث القائمة في النافذة
+        calculateTotal(); // تحديث المجموع النهائي
+    }
+}
+
+</script>
+
+
+<style>
+:root 
+{
+   --primary-color: #1a202c;
+   --accent-color: #3182ce;
+   --bg-light: #f7fafc;
+   --white: #ffffff;
+   --danger: #e53e3e;
+   --shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+
+body 
+{
+   margin: 0;
+ ; background-color: var(--bg-light);
+ ; color: var(--primary-color);
+ ; direction: rtl;
+}
+
+
+        /* --- الهيدر --- */
+.header-section 
+{
+background-color : #8ebc8e;
+padding : 80px 20px;
+text-align : center;
+color : whitesmoke ;
+border-bottom-left-radius : 50px;
+border-bottom-right-radius : 50px;
+box-shadow : -5px -10px 5px #8ebc8e
+}
+
+.main-title { font-size: 3rem; font-weight: 900; margin-bottom: 10px; color : white ; font-family : 'almarai' , sans-serif}
+
+p.sub-title
+{
+font-size : 21px
+; margin-bottom : 30px
+; color : white
+; font-family : 'readex pro' , sans-serif 
+}
+
+.search-container {
+max-width: 600px;
+margin: 0 auto;
+background: var(--white);
+padding: 8px;
+border-radius: 100px;
+display: flex;
+box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+position : relative
+}
+
+        .search-input {
+            flex: 1; border: none; padding: 15px 25px;
+            font-family: 'Tajawal'; font-size: 1rem; outline: none; background: transparent;
+        }
+
+.btn-search
+{
+background-color : #8ebc8e
+; color : white
+; border : none
+; padding : 12px 35px
+; border-radius : 100px 
+; cursor : pointer
+; font-weight : 700
+; box-shadow : 0 5px 20px #04ff0066
+}
+
+        /* --- شبكة الملازم --- */
+        #results-container {
+            display: none;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: 100px auto 50px;
+            padding: 0 20px;
+           }
+
+        .book-card {
+            background : var(--white) ;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+            margin-top : -40px  
+            }
+
+            .book-card:hover
+            {
+                box-shadow : 0 7px 20px #04ff0066 ;
+                transform : scale(1.04)
+            }
+
+            img.mind-logo-anim
+            {
+               width : 50px
+             ; height : 50px
+             ; animation : mind 10s ease-in-out alternate infinite    
+             ; position : absolute
+             ; top : -26px 
+             ; left : 10px
+            }
+
+            @keyframes mind
+            {
+             from
+             {
+                transform : translate(0px,0px)
+             }
+             to
+             {
+                transform : translate(555px,0px) rotate(360deg)
+             }
+            }
+
+        .image-wrapper { 
+            height: 450px; 
+            overflow: hidden;
+            background: #f1f1f1; 
+            
+        }
+        
+        .image-wrapper img.mlz { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover;
+            background-color: #f8fafc;
+            transition : all 350ms linear 0ms
+        }
+
+        img.mlz:hover
+        {
+           transform : scale(1.1110) 
+        }
+
+        .card-details { padding: 25px; flex-grow: 1; display: flex; flex-direction: column; }
+       
+span.badge
+{
+   background-color : #8ebc8e
+ ; color : white
+ ; padding : 6px 14px
+ ; border-radius : 10px
+ ; font-size : 0.85rem
+ ; width: fit-content
+ ; margin-bottom : 19px
+ ; font-weight: 700
+ ; font-family : 'almarai' , sans-serif
+ ; box-shadow : 0 5px 20px #04ff0066
+}
+
+h3.book-name
+{
+   font-size : 1.3rem
+ ; margin: 0 0 20px 
+ ; color: #000000
+ ; font-family : 'almarai' , sans-serif
+ ; font-weight : 1000
+}
+
+p.mlz-info
+{
+   color : #64748b    
+ ; background-color : #f0f3f5cf
+ ; padding : 7px 10px  
+ ; font-family : 'readex pro' , sans-serif
+ ; font-weight : 200
+ ; border-radius : 10px
+}
+
+span.price-text
+{
+   font-family : 'readex pro' , sans-serif   
+ ; font-size : 1.6rem
+ ; font-weight : 900   
+
+}
+
+        .footer-card {
+            display: flex; justify-content: space-between; align-items: center;
+            margin-top: auto; border-top: 1px solid #f1f5f9; padding-top: 20px;
+        }
+
+
+        .btn-order {
+            background : #8ebc8e ; color: white; border: none;
+            padding-top: 15px; padding-bottom : 15px ; padding-right : 25px ; padding-left : 50px ; border-radius: 15px; cursor: pointer; font-weight: 0
+            ; font-family: 'almarai' , sans-serif
+            ;transition: 0.3s; margin-top : 20px  ; box-shadow : 0 5px 20px #04ff0066 
+        }
+
+div.text
+{
+font-family: 'almarai' , sans-serif 
+; background-color : #8ebc8e 
+; border-top-left-radius : 40px
+; border-top-right-radius : 40px
+; color : white
+; width : 100%
+; height : 100px
+; position : absolute
+; right : 0px 
+; top : 0px
+; left : 0px
+; text-align : right
+}
+
+div.text h2
+{
+margin-right : 37px 
+}
+ 
+        /* --- السلة العائمة --- */
+        .modern-cart {
+            position: fixed; bottom: 30px; left: 30px;
+            background-color : #8ebc8e; color: whitesmoke;
+            padding: 12px 25px; border-radius: 100px;
+            display: flex; align-items: center; gap: 15px;
+           ; cursor: pointer; z-index: 1000; box-shadow : 0 5px 20px #04ff0066
+        }
+
+ 
+.cart-icon-circle 
+{ background-color : #f5f5f536
+; width : 40px
+; height : 40px
+; border-radius : 50%
+; display : flex
+; align-items : center
+; justify-content : center
+}
+
+
+
+
+
+        /* --- النافذة المنبثقة --- */
+.modal-overlay {
+display: none; position: fixed; inset: 0;
+background: rgba(0,0,0,0.6); backdrop-filter: blur(5px);
+z-index: 2000; justify-content: center; align-items: center;
+}
+
+div.modal-box {
+background-color : white
+ ; width : 95%
+ ; max-width : 500px
+ ; padding : 35px 
+ ; border-radius : 40px 
+ ; text-align: center
+ ; max-height: 90vh
+ ; overflow-y: auto
+ ; position : relative
+}
+
+div.input-group
+{
+   margin-bottom : 15px
+ ; text-align : right   
+}
+
+div.input-group-mlz 
+{ 
+   margin-top : 120px
+ ; text-align : right
+ ; background-color : #f0f3f5cf
+ ; border-radius : 13px
+ ; border : 1px #d5d5d5 solid
+ ; position : relative  
+}
+
+div.input-group-mlz label.design
+{
+display : block
+; position : absolute
+; top : -30px
+; font-weight : 700 
+; font-size : 0.9rem 
+; color : #8ebc8e 
+;font-family : 'almarai' , sans-serif
+}
+
+div.input-group input
+{
+background-color : #f0f3f5cf
+; border : 1px solid #d5d5d5
+; margin-top : 50px    
+; padding : 8px
+; border-radius : 10px
+; width : 96%
+}
+
+div.input-group input.city
+{
+background-color : #f0f3f5cf
+; border : 1px solid #d5d5d5
+; margin-top : 50px    
+; padding : 8px
+; border-radius : 10px
+; width : 91%
+}
+
+div.input-group label.design
+{
+display : block
+; margin-bottom : -45px 
+; margin-top : 25px
+; font-weight : 700 
+; font-size : 0.9rem 
+; color : #8ebc8e 
+; font-family : 'almarai' , sans-serif
+}
+        
+
+        .address-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+div.total-box 
+{ 
+background : #f0f3f5cf
+; padding : 15px
+; border-radius : 20px
+; margin : 10px 0
+; border : 2px dashed #d5d5d5
+; text-align : right
+; font-size : 0.9rem
+}
+
+div.total-line
+{
+   display : flex 
+; justify-content : space-between     
+}
+
+div.total-line span.black
+{
+  margin-bottom : 5px
+; background-color : transparent
+; color : black
+; font-family : 'almarai' , sans-serif
+}
+
+div.total-line span.green
+{
+  margin-bottom : 5px
+; background-color : transparent
+; color : #8ebc8e
+; font-family : 'almarai' , sans-serif
+}
+
+div.final-total
+{
+border-top : 1px solid #cbd5e0
+; padding-top : 10px
+; margin-top : 10px 
+; font-weight : 900 
+; font-size : 1.1rem 
+; color : #8ebc8e
+}
+
+        .modal-actions { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 20px; }
+        .action-btn { border: none; padding: 15px; border-radius: 15px; color: white; cursor: pointer; font-weight: 700; font-family: 'Tajawal'; font-size: 1rem; }
+        .btn-wa { background: #25D366; }
+        .btn-tg { background: #0088cc; }
+        .btn-ig { 
+                   background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); 
+                   color: white;
+}
+        
+div.secondary-actions 
+{
+display : flex 
+; justify-content : space-between 
+; margin-top : 20px 
+; padding-top : 15px 
+; border-top : 1px solid #f1f5f9
+; position : relative
+}
+.btn-clear 
+{
+color : red
+; background-color : transparent
+; border : none
+; cursor : pointer
+; font-weight : 700 
+; font-family : 'almarai' , sans-serif
+; position : absolute
+; right : 211px
+}
+
+
+.btn-close-x {
+    color: white;
+    background-color : transparent
+   ; border: none;
+    position: absolute;
+    top: 22px; 
+    left: 37px;    
+    font-size: 25px;
+    cursor: pointer;
+}
+
+        @media (max-width : 768px) {
+            #results-container { grid-template-columns: 1fr 1fr; gap: 12px; } 
+            .image-wrapper { height: 470px; }
+        }
+
+        /* حاوية القائمة */
+#cartItemsList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/* مستطيل الملزمة الواحدة */
+.item-chip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f7f9fa; /* خلفية رصاصية فاتحة */
+    padding: 12px 18px;
+    border-radius: 18px;
+    border: 1px solid #edf2f7;
+    width: 100%;
+    box-sizing: border-box;
+    direction: rtl; /* يضمن الترتيب من اليمين */
+}
+
+/* 1. اسم الملزمة (الجهة اليمنى) */
+.item-name-text {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: #2d3748;
+    flex: 1; /* تأخذ المساحة لتدفع السعر للوسط */
+    text-align: right;
+}
+
+/* 2. السعر (في المنتصف) */
+.item-price-tag {
+    font-family: 'Almarai', sans-serif; /* الخط الذي طلبته */
+    font-size: 0.9rem;
+    color: #7eb67d; /* اللون الأخضر */
+    font-weight: 800;
+    text-align: center;
+    margin: 0 30px; /* مسافة 30px عن الزر */
+    white-space: nowrap;
+}
+
+/* 3. زر الحذف (الجهة اليسرى) */
+.btn-remove-chip {
+background : transparent;
+border : none;
+color: #e53e3e;
+cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 0;
+transition: 0.2s;
+min-width: 24px;
+}
+
+.btn-remove-chip:hover
+{
+transform: scale(1.2);
+}
+
+    </style>
